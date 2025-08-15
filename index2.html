@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ของตกแต่งคฤหาสน์หรูหรา</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Noto+Sans+Thai:wght@300;400;700&display=swap');
+
+        :root {
+            --primary-bg: #f5f5f5;
+            --secondary-bg: #ffffff;
+            --text-color: #333333;
+            --secondary-text: #666666;
+            --border-color: #e0e0e0;
+            --accent-color: #a0a0a0;
+        }
+
+        body {
+            font-family: 'Noto Sans Thai', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--primary-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--secondary-bg);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--text-color);
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-family: 'Noto Sans Thai', sans-serif;
+            font-weight: 300;
+            color: var(--secondary-text);
+            margin-top: 10px;
+            font-size: 1.1rem;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            padding: 40px 0;
+        }
+
+        .product-item {
+            background-color: var(--secondary-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+
+        .product-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin: 0 0 10px 0;
+            color: var(--text-color);
+        }
+
+        .product-info p {
+            font-size: 1rem;
+            color: var(--secondary-text);
+            margin: 0 0 15px 0;
+        }
+
+        .price {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--text-color);
+        }
+
+        .buy-btn {
+            display: inline-block;
+            padding: 10px 25px;
+            background-color: var(--accent-color);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            transition: background-color 0.3s ease;
+        }
+
+        .buy-btn:hover {
+            background-color: #888888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>สินค้าตกแต่งคฤหาสน์ 👑</h1>
+            <p>ยกระดับบ้านของคุณสู่ความหรูหราสง่างาม</p>
+        </header>
+
+        <section class="product-grid">
+            <div class="product-item">
+                <img src="https://via.placeholder.com/400x250/EAEAEA/888888?text=โคมไฟระย้า" alt="โคมไฟระย้า">
+                <div class="product-info">
+                    <h3>โคมไฟระย้าคริสตัล</h3>
+                    <p>โคมไฟดีไซน์หรูหรา เพิ่มความสว่างและสง่างาม</p>
+                    <div class="price">฿ 25,000</div>
+                    <a href="#" class="buy-btn">ซื้อเลย</a>
+                </div>
+            </div>
+
+            <div class="product-item">
+                <img src="https://via.placeholder.com/400x250/EAEAEA/888888?text=โซฟาหนังแท้" alt="โซฟาหนังแท้">
+                <div class="product-info">
+                    <h3>โซฟาหนังแท้</h3>
+                    <p>โซฟาหนังคุณภาพสูง นุ่มสบาย ดีไซน์โมเดิร์น</p>
+                    <div class="price">฿ 45,000</div>
+                    <a href="#" class="buy-btn">ซื้อเลย</a>
+                </div>
+            </div>
+
+            <div class="product-item">
+                <img src="https://via.placeholder.com/400x250/EAEAEA/888888?text=พรมลายหินอ่อน" alt="พรมลายหินอ่อน">
+                <div class="product-info">
+                    <h3>พรมลายหินอ่อน</h3>
+                    <p>พรมขนสั้น ลายหินอ่อนสุดคลาสสิก</p>
+                    <div class="price">฿ 8,500</div>
+                    <a href="#" class="buy-btn">ซื้อเลย</a>
+                </div>
+            </div>
+
+            <div class="product-item">
+                <img src="https://via.placeholder.com/400x250/EAEAEA/888888?text=โต๊ะกลางทองเหลือง" alt="โต๊ะกลางทองเหลือง">
+                <div class="product-info">
+                    <h3>โต๊ะกลางทองเหลือง</h3>
+                    <p>โต๊ะกลางทองเหลือง ดีไซน์เรียบหรู</p>
+                    <div class="price">฿ 12,000</div>
+                    <a href="#" class="buy-btn">ซื้อเลย</a>
+                </div>
+            </div>
+
+            <div class="product-item">
+                <img src="https://via.placeholder.com/400x250/EAEAEA/888888?text=ภาพวาดนามธรรม" alt="ภาพวาดนามธรรม">
+                <div class="product-info">
+                    <h3>ภาพวาดนามธรรม</h3>
+                    <p>ภาพวาดขนาดใหญ่ เพิ่มสไตล์ให้ห้องนั่งเล่น</p>
+                    <div class="price">฿ 6,000</div>
+                    <a href="#" class="buy-btn">ซื้อเลย</a>
+                </div>
+            </div>
+            
+            <div class="product-item">
+                <img src="https://via.placeholder.com/400x250/EAEAEA/888888?text=แจกันเซรามิก" alt="แจกันเซรามิก">
+                <div class="product-info">
+                    <h3>แจกันเซรามิกสไตล์ Minimal</h3>
+                    <p>แจกันเซรามิกรูปทรงทันสมัย สีขาวสะอาดตา</p>
+                    <div class="price">฿ 2,500</div>
+                    <a href="#" class="buy-btn">ซื้อเลย</a>
+                </div>
+            </div>
+
+            <div class="product-item">
+                <img src="https://via.placeholder.com/400x250/EAEAEA/888888?text=กระจกเงาติดผนัง" alt="กระจกเงาติดผนัง">
+                <div class="product-info">
+                    <h3>กระจกเงาติดผนัง</h3>
+                    <p>กระจกเงาขอบทองเหลือง ส่องประกายความหรูหรา</p>
+                    <div class="price">฿ 9,800</div>
+                    <a href="#" class="buy-btn">ซื้อเลย</a>
+                </div>
+            </div>
+
+            <div class="product-item">
+                <img src="https://via.placeholder.com/400x250/EAEAEA/888888?text=ชุดโต๊ะอาหารหินอ่อน" alt="ชุดโต๊ะอาหารหินอ่อน">
+                <div class="product-info">
+                    <h3>ชุดโต๊ะอาหารหินอ่อน</h3>
+                    <p>โต๊ะอาหารหินอ่อนขนาด 6 ที่นั่ง พร้อมเก้าอี้</p>
+                    <div class="price">฿ 68,000</div>
+                    <a href="#" class="buy-btn">ซื้อเลย</a>
+                </div>
+            </div>
+
+            <div class="product-item">
+                <img src="https://via.placeholder.com/400x250/EAEAEA/888888?text=ชุดเครื่องนอนผ้าซาติน" alt="ชุดเครื่องนอนผ้าซาติน">
+                <div class="product-info">
+                    <h3>ชุดเครื่องนอนผ้าซาติน</h3>
+                    <p>ผ้าปูที่นอนนุ่มลื่น ให้ความรู้สึกหรูหราทุกสัมผัส</p>
+                    <div class="price">฿ 4,500</div>
+                    <a href="#" class="buy-btn">ซื้อเลย</a>
+                </div>
+            </div>
+
+            <div class="product-item">
+                <img src="https://via.placeholder.com/400x250/EAEAEA/888888?text=เทียนหอมอโรมา" alt="เทียนหอมอโรมา">
+                <div class="product-info">
+                    <h3>เทียนหอมอโรมา</h3>
+                    <p>เทียนหอมกลิ่นหรูหรา สร้างบรรยากาศผ่อนคลาย</p>
+                    <div class="price">฿ 1,200</div>
+                    <a href="#" class="buy-btn">ซื้อเลย</a>
+                </div>
+            </div>
+
+            <div class="product-item">
+                <img src="https://via.placeholder.com/400x250/EAEAEA/888888?text=ชั้นวางหนังสือเหล็ก" alt="ชั้นวางหนังสือเหล็ก">
+                <div class="product-info">
+                    <h3>ชั้นวางหนังสือเหล็ก</h3>
+                    <p>ชั้นวางของดีไซน์ทันสมัย โครงสร้างแข็งแรง</p>
+                    <div class="price">฿ 15,000</div>
+                    <a href="#" class="buy-btn">ซื้อเลย</a>
+                </div>
+            </div>
+
+            <div class="product-item">
+                <img src="https://via.placeholder.com/400x250/EAEAEA/888888?text=นาฬิกาแขวนผนัง" alt="นาฬิกาแขวนผนัง">
+                <div class="product-info">
+                    <h3>นาฬิกาแขวนผนัง</h3>
+                    <p>นาฬิกาแขวนขนาดใหญ่ ดีไซน์หรูหรา</p>
+                    <div class="price">฿ 7,500</div>
+                    <a href="#" class="buy-btn">ซื้อเลย</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
